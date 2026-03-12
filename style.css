@@ -1,0 +1,87 @@
+/* Reset default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body common style */
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    background-size: cover;
+    
+}
+
+/* Different background images for each page */
+.home {
+    background-image: url("background.png");
+}
+
+.gallery-page {
+    background-image: url("background.png");
+}
+
+.about-page {
+    background-image: url("background.png");
+}
+
+.famous-page {
+    background-image: url("background.png");
+}
+
+/* Dark overlay effect */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    z-index: -1;
+}
+
+/* Navigation bar */
+nav {
+    background-color: rgba(0,0,0,0.8);
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* Header */
+header {
+    padding: 60px 20px;
+}
+
+/* Section */
+section {
+    padding: 40px;
+}
+
+/* Gallery images */
+.gallery img {
+    width: 250px;
+    height: 250px;
+    margin: 15px;
+    border-radius: 10px;
+    border: 3px solid white;
+}
+
+/* Footer */
+footer {
+    background-color: rgba(0,0,0,0.8);
+    padding: 15px;
+    margin-top: 40px;
+}
